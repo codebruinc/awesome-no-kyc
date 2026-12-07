@@ -241,6 +241,7 @@ Ways to shop online while preserving privacy.
 | [The Bitcoin Company](https://thebitcoincompany.com/) | Gift cards via Lightning. | ⚡ Lightning |
 | [Purse.io](https://purse.io/) | Amazon shopping with Bitcoin discount. | 🟠 BTC |
 | [ShopInBit](https://shopinbit.com/) | EU shopping with crypto. | 🟠 ⬛ BTC, XMR |
+| [XMRList](https://xmrlist.com/) | Directory of shops and services that accept Monero, with the KYC policy noted for each. No account. | ⬛ XMR |
 | [Travala](https://travala.com/) | Travel booking with crypto. | 🟠 Multiple |
 
 ---
