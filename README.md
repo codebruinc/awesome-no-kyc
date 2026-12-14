@@ -190,6 +190,7 @@ VPN services and privacy tools that don't require personal information.
 | [OVPN](https://ovpn.com/) | No-logs VPN. Crypto accepted. | 🟠 BTC |
 | [1984 Hosting](https://1984.hosting/) | Iceland-based. Privacy focused. | 🟠 BTC |
 | [Njalla VPN](https://njal.la/) | From the Pirate Bay founder. | 🟠 ⬛ BTC, XMR |
+| [ProxyBase](https://proxybase.xyz/) ⭐ | Headless SOCKS5 proxy API for AI agents. Crypto payments, no email or ID. | 🟠 BTC, ETH, USDT, USDC, SOL |
 | [Tor](https://torproject.org/) ⭐ | Free anonymity network. | Free |
 | [I2P](https://geti2p.net/) ⭐ | Anonymous network layer. | Free |
 | [Lokinet](https://lokinet.org/) ⭐ | Decentralized onion routing. | Free |
