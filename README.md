@@ -173,6 +173,7 @@ Mobile data and eSIMs without account requirements or identity verification.
 | [PikaSim](https://pikasim.com/) ⭐ | Privacy eSIM for 170+ countries. No account, no ID, no email with crypto. | 🟠 ⚡ ⬛ BTC, Lightning, XMR |
 | [Silent.Link](https://silent.link/) ⭐ | Anonymous eSIM with data, SMS, and calls. | 🟠 ⬛ BTC, XMR |
 | [ESIM.me](https://esim.me/) | Physical eSIM card. Can pay with crypto. | 🟠 BTC via BTCPay |
+| [goAFK](https://goafk.io/) | Prepaid travel data eSIMs for 148 countries. No ID or KYC required; instant QR delivery. | 🟠 BTC, USDT, USDC, ETH, SOL, TON, LTC, Card |
 
 ---
 
