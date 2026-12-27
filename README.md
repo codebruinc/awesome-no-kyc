@@ -75,6 +75,7 @@ Peer-to-peer and decentralized exchanges that don't require identity verificatio
 | [Majestic Bank](https://majesticbank.sc/) 🧅 | No-account instant swaps. Tor available. | 🟠 ⬛ Multiple |
 | [FixedFloat](https://fixedfloat.com/) | Instant exchange with no registration for small amounts. | 🟠 ⚡ Multiple |
 | [SideShift.ai](https://sideshift.ai/) | No-account instant swaps. | 🟠 ⬛ Multiple |
+| [SwapKing](https://swapking.io/) | No-account instant swaps. ID may be requested if a transaction is flagged. | 🟠 ⬛ Multiple |
 | [Haveno](https://haveno.exchange/) | Decentralized Monero DEX (Bisq fork). Desktop app. | ⬛ XMR |
 
 ### Wallets
