@@ -158,6 +158,7 @@ Virtual phone numbers and SMS services without identity verification.
 
 | Service | Description | Payment Methods |
 |---------|-------------|-----------------|
+| [PikaSim](https://pikasim.com/) ⭐ | eSIMs with a real carrier phone number (calls, SMS and data), plus SMS verification numbers. No account, no ID, no email. | 🟠 ⚡ ⬛ BTC, Lightning, XMR, ZEC, USDT, Card |
 | [Silent.Link](https://silent.link/) ⭐ | Anonymous eSIM with SMS capability. | 🟠 ⬛ BTC, XMR |
 | [JMP.chat](https://jmp.chat/) | Phone number via XMPP/SIP. | 🟠 BTC, Credit card |
 | [Crypton.sh](https://crypton.sh/) | Cloud SIM for SMS. Encrypted. | 🟠 ⬛ BTC, XMR, Card |
@@ -171,7 +172,7 @@ Mobile data and eSIMs without account requirements or identity verification.
 
 | Service | Description | Payment Methods |
 |---------|-------------|-----------------|
-| [PikaSim](https://pikasim.com/) ⭐ | Privacy eSIM for 170+ countries. No account, no ID, no email with crypto. | 🟠 ⚡ ⬛ BTC, Lightning, XMR |
+| [PikaSim](https://pikasim.com/) ⭐ | Data eSIMs for 190+ countries, eSIMs with a real phone number (calls and SMS), SMS verification numbers, Monthly and Forever plans. No account, no ID, no email. | 🟠 ⚡ ⬛ BTC, Lightning, XMR, ZEC, USDT, Card |
 | [Silent.Link](https://silent.link/) ⭐ | Anonymous eSIM with data, SMS, and calls. | 🟠 ⬛ BTC, XMR |
 | [ESIM.me](https://esim.me/) | Physical eSIM card. Can pay with crypto. | 🟠 BTC via BTCPay |
 
@@ -254,7 +255,7 @@ Travel services that accept cryptocurrency or don't require full KYC.
 
 | Service | Description | Payment Methods |
 |---------|-------------|-----------------|
-| [PikaSim](https://pikasim.com/) ⭐ | Privacy eSIM for travel. 170+ countries. | 🟠 ⚡ ⬛ BTC, Lightning, XMR |
+| [PikaSim](https://pikasim.com/) ⭐ | Privacy eSIM for travel. 190+ countries, plus regional and global plans. | 🟠 ⚡ ⬛ BTC, Lightning, XMR, ZEC, USDT, Card |
 | [Travala](https://travala.com/) | Hotels and flights with crypto. | 🟠 Multiple |
 | [Bitcoin Holidays](https://bitcoin-holidays.com/) | Vacation rentals with Bitcoin. | 🟠 BTC |
 | [CheapAir](https://cheapair.com/) | Flights with Bitcoin. | 🟠 BTC |
