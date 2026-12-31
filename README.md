@@ -76,6 +76,7 @@ Peer-to-peer and decentralized exchanges that don't require identity verificatio
 | [FixedFloat](https://fixedfloat.com/) | Instant exchange with no registration for small amounts. | 🟠 ⚡ Multiple |
 | [SideShift.ai](https://sideshift.ai/) | No-account instant swaps. | 🟠 ⬛ Multiple |
 | [Haveno](https://haveno.exchange/) | Decentralized Monero DEX (Bisq fork). Desktop app. | ⬛ XMR |
+| [Silent.Exchange](https://silent.exchange/) | No-account swaps. Silent Trades mode: no KYC, flagged deposits refunded. Default mode may ask ID. | 🟠 ⬛ BTC, XMR and many other coins |
 
 ### Wallets
 
