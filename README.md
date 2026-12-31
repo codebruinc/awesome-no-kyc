@@ -211,6 +211,7 @@ Domain registration and web hosting without identity verification.
 | [Bitlaunch](https://bitlaunch.io/) | VPS with instant crypto payment. | 🟠 ⚡ BTC, Lightning |
 | [Servers Guru](https://servers.guru/) | VPS accepting Monero. | ⬛ XMR |
 | [EQVPS](https://eqvps.com/) | Crypto-native VPS. No account, email + crypto only. Order via API/MCP. | USDC, USDT |
+| [Packetra](https://packetra.com/) | VPS, dedicated, shared hosting and domains in Finland and Switzerland. Email-only signup, no ID. | 🟠 ⬛ BTC, XMR, altcoins via CoinPayments |
 
 ---
 
