@@ -173,6 +173,7 @@ Mobile data and eSIMs without account requirements or identity verification.
 | [PikaSim](https://pikasim.com/) ⭐ | Privacy eSIM for 170+ countries. No account, no ID, no email with crypto. | 🟠 ⚡ ⬛ BTC, Lightning, XMR |
 | [Silent.Link](https://silent.link/) ⭐ | Anonymous eSIM with data, SMS, and calls. | 🟠 ⬛ BTC, XMR |
 | [ESIM.me](https://esim.me/) | Physical eSIM card. Can pay with crypto. | 🟠 BTC via BTCPay |
+| [CardsRelay](https://cardsrelay.com/esim) | Data-only travel eSIMs for 200 countries. No account, email required. | 🟠 ⚡ ⬛ BTC, Lightning, XMR, DASH (Core and Shielded), fUSD, more |
 
 ---
 
@@ -238,7 +239,7 @@ Ways to shop online while preserving privacy.
 |---------|-------------|-----------------|
 | [CoinCards](https://coincards.com/) ⭐ | Buy gift cards with crypto. No account. | 🟠 ⚡ ⬛ BTC, Lightning, XMR |
 | [Bitrefill](https://bitrefill.com/) | Gift cards and mobile top-ups. | 🟠 ⚡ BTC, Lightning |
-| [CardsRelay](https://cardsrelay.com/) | Gift cards and mobile top-ups. ~2,500 brands. No account. | 🟠 ⬛ BTC, XMR, ZEC, ZANO, more |
+| [CardsRelay](https://cardsrelay.com/) | Gift cards and mobile top-ups. ~2,000 brands. No account, email required. | 🟠 ⚡ ⬛ BTC, Lightning, XMR, DASH (Core and Shielded), fUSD, more |
 | [The Bitcoin Company](https://thebitcoincompany.com/) | Gift cards via Lightning. | ⚡ Lightning |
 | [Purse.io](https://purse.io/) | Amazon shopping with Bitcoin discount. | 🟠 BTC |
 | [ShopInBit](https://shopinbit.com/) | EU shopping with crypto. | 🟠 ⬛ BTC, XMR |
