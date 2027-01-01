@@ -175,6 +175,7 @@ Mobile data and eSIMs without account requirements or identity verification.
 | [PikaSim](https://pikasim.com/) ⭐ | Data eSIMs for 190+ countries, eSIMs with a real phone number (calls and SMS), SMS verification numbers, Monthly and Forever plans. No account, no ID, no email. | 🟠 ⚡ ⬛ BTC, Lightning, XMR, ZEC, USDT, Card |
 | [Silent.Link](https://silent.link/) ⭐ | Anonymous eSIM with data, SMS, and calls. | 🟠 ⬛ BTC, XMR |
 | [ESIM.me](https://esim.me/) | Physical eSIM card. Can pay with crypto. | 🟠 BTC via BTCPay |
+| [NoIDeSim](https://www.noidesim.com/) 🧅 | Travel data eSIMs for 190+ countries. No account, no ID, no email: an order code replaces login. Also sold via a Telegram bot. | ⬛ XMR, USDT, USDC, LTC, Telegram Stars |
 
 ---
 
